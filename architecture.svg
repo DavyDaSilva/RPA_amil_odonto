@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+  <title id="title">Arquitetura do protótipo de RPA AMIL Odontológico</title>
+  <desc id="desc">Dois fluxos atuais: planejamento de relatórios por linha de comando e consulta de apólices no Facilite. A integração entre eles e o portal está pendente.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f9fc"/>
+      <stop offset="1" stop-color="#eaf3f5"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c9b8a"/>
+      <stop offset="1" stop-color="#087b83"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#102d42" flood-opacity=".09"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#66849a"/>
+    </marker>
+    <marker id="arrowTeal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0b9888"/>
+    </marker>
+  </defs>
+  <rect width="1440" height="760" rx="28" fill="url(#bg)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="72" y="72" fill="#102c40" font-size="30" font-weight="700">Como o protótipo funciona hoje</text>
+    <text x="72" y="104" fill="#60798b" font-size="16">Dois comandos independentes, com saídas claras e uma integração planejada.</text>
+
+    <rect x="68" y="137" width="1304" height="294" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <rect x="68" y="137" width="10" height="294" rx="5" fill="#20b69f"/>
+    <rect x="96" y="161" width="126" height="28" rx="14" fill="#e4f7f3"/>
+    <text x="114" y="180" fill="#087c72" font-size="12" font-weight="700" letter-spacing="1.2">IMPLEMENTADO</text>
+    <text x="96" y="221" fill="#17344a" font-size="20" font-weight="700">Planejamento de relatórios</text>
+
+    <rect x="100" y="250" width="260" height="128" rx="16" fill="#f5f9fb" stroke="#dbe7ed"/>
+    <text x="124" y="279" fill="#4e6a7d" font-size="12" font-weight="700" letter-spacing="1">ENTRADA CLI</text>
+    <text x="124" y="310" fill="#18364c" font-size="17" font-weight="600">Cliente + data + ciclo</text>
+    <text x="124" y="341" fill="#627d8e" font-size="14">Contratos na ordem do portal</text>
+    <text x="124" y="362" fill="#627d8e" font-size="14">Apólice central identificada</text>
+
+    <path d="M368 314 H425" fill="none" stroke="#66849a" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <rect x="439" y="250" width="310" height="128" rx="16" fill="#f0f8f8" stroke="#cce7e3"/>
+    <text x="463" y="279" fill="#087c72" font-size="12" font-weight="700" letter-spacing="1">MOTOR PYTHON</text>
+    <text x="463" y="310" fill="#18364c" font-size="17" font-weight="600">Valida dados e regras</text>
+    <text x="463" y="341" fill="#627d8e" font-size="14">Calcula competências e arquivos</text>
+    <text x="463" y="362" fill="#627d8e" font-size="14">Organiza tipo, apólice e pasta</text>
+
+    <path d="M757 314 H814" fill="none" stroke="#0b9888" stroke-width="2.5" marker-end="url(#arrowTeal)"/>
+
+    <rect x="828" y="250" width="260" height="128" rx="16" fill="#f2f8fc" stroke="#d6e5ee"/>
+    <text x="852" y="279" fill="#46738d" font-size="12" font-weight="700" letter-spacing="1">SAÍDA</text>
+    <text x="852" y="310" fill="#18364c" font-size="17" font-weight="600">Plano de execução</text>
+    <text x="852" y="341" fill="#627d8e" font-size="14">JSON impresso no terminal</text>
+    <text x="852" y="362" fill="#627d8e" font-size="14">CSV no ciclo 1 · PDF no 15</text>
+
+    <rect x="1110" y="250" width="230" height="128" rx="16" fill="#fffaf0" stroke="#f1ddad" stroke-dasharray="7 6"/>
+    <text x="1134" y="279" fill="#a76c12" font-size="12" font-weight="700" letter-spacing="1">AINDA PENDENTE</text>
+    <text x="1134" y="310" fill="#594a31" font-size="16" font-weight="600">Portal e downloads</text>
+    <text x="1134" y="341" fill="#806d4d" font-size="14">Login · baixar · gravar</text>
+    <text x="1134" y="362" fill="#806d4d" font-size="14">pastas de destino</text>
+
+    <rect x="68" y="459" width="1304" height="238" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <rect x="68" y="459" width="10" height="238" rx="5" fill="#75a6d3"/>
+    <rect x="96" y="483" width="126" height="28" rx="14" fill="#eaf3fb"/>
+    <text x="114" y="502" fill="#457aa5" font-size="12" font-weight="700" letter-spacing="1.2">IMPLEMENTADO</text>
+    <text x="96" y="543" fill="#17344a" font-size="20" font-weight="700">Consulta de apólices no Facilite</text>
+
+    <rect x="100" y="566" width="300" height="100" rx="15" fill="#f5f9fb" stroke="#dbe7ed"/>
+    <text x="124" y="594" fill="#4e6a7d" font-size="12" font-weight="700" letter-spacing="1">COMANDO</text>
+    <text x="124" y="627" fill="#18364c" font-size="17" font-weight="600">--listar-facilite</text>
+    <text x="124" y="649" fill="#627d8e" font-size="13">Authorization opcional via ambiente</text>
+
+    <path d="M408 616 H465" fill="none" stroke="#66849a" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <rect x="479" y="566" width="340" height="100" rx="15" fill="#f0f8f8" stroke="#cce7e3"/>
+    <text x="503" y="594" fill="#087c72" font-size="12" font-weight="700" letter-spacing="1">FILTRO HTTPS</text>
+    <text x="503" y="627" fill="#18364c" font-size="17" font-weight="600">AMIL · Odonto · ativa</text>
+    <text x="503" y="649" fill="#627d8e" font-size="13">Porte empresarial e acesso disponível</text>
+
+    <path d="M827 616 H884" fill="none" stroke="#0b9888" stroke-width="2.5" marker-end="url(#arrowTeal)"/>
+
+    <rect x="898" y="566" width="280" height="100" rx="15" fill="#f2f8fc" stroke="#d6e5ee"/>
+    <text x="922" y="594" fill="#46738d" font-size="12" font-weight="700" letter-spacing="1">RESUMO JSON</text>
+    <text x="922" y="627" fill="#18364c" font-size="17" font-weight="600">Cliente + apólice</text>
+    <text x="922" y="649" fill="#627d8e" font-size="13">Sem exibir as credenciais</text>
+
+    <path d="M1187 616 H1232" fill="none" stroke="#99aab4" stroke-width="2" stroke-dasharray="5 5"/>
+    <circle cx="1253" cy="616" r="17" fill="#fffaf0" stroke="#e9c875" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="1248" y="622" fill="#a76c12" font-size="18" font-weight="700">?</text>
+    <text x="1215" y="652" fill="#8b7449" font-size="12">regras a validar</text>
+  </g>
+</svg>
